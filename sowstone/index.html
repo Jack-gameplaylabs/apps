@@ -15,7 +15,8 @@
   h1{font-size:1.7rem;margin:.5em 0 .2em}
   .tag{color:#9aa0aa;font-size:1.1rem;margin:0 auto 22px;max-width:32em}
   .badge{display:inline-block;line-height:0}
-  .badge img{height:60px;width:auto}
+  .badges{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px}
+  .badge img{height:56px;width:auto}
   .soon-note{margin:10px 0 0;color:#9aa0aa;font-size:.9rem}
   .soon{display:inline-block;border:1px solid #2a2d34;border-radius:999px;padding:8px 18px;color:#b9bec7;background:#1b1e24}
   .cards{display:grid;gap:14px;margin:40px 0}
@@ -31,8 +32,10 @@
   <span class="icon"></span>
   <h1>Mancala 2 Player: Sowstone</h1>
   <p class="tag">Play mancala against a computer that really thinks &mdash; or pass the phone and play a friend.</p>
-  <a class="badge" href="https://play.google.com/store/apps/details?id=com.gameplaylabs.galaxy.mancala" target="_blank" rel="noopener"><img src="/sowstone/google-play-badge.png" alt="Get it on Google Play"></a>
-  <p class="soon-note">App Store &mdash; coming soon</p>
+  <div class="badges">
+    <a class="badge" href="https://apps.apple.com/app/id6823556741" target="_blank" rel="noopener"><img src="/sowstone/app-store-badge.svg" alt="Download on the App Store"></a>
+    <a class="badge" href="https://play.google.com/store/apps/details?id=com.gameplaylabs.galaxy.mancala" target="_blank" rel="noopener"><img src="/sowstone/google-play-badge.png" alt="Get it on Google Play"></a>
+  </div>
 </div>
 
 <div class="cards">
